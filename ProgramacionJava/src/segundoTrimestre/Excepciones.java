@@ -1,4 +1,4 @@
-package primerTrimestre;
+package segundoTrimestre;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;

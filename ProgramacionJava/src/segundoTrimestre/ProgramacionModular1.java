@@ -1,4 +1,4 @@
-package primerTrimestre;
+package segundoTrimestre;
 
 /* 
  * Dividir un programa en funciones nos ayuda a que la lógica del programa sea mas sencilla, 

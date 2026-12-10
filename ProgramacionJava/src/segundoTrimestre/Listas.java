@@ -160,7 +160,7 @@ public class Listas {
 		for (String n: nombresArray)
 			System.out.print(n + " - ");
 		
-		System.out.println("---");
+		System.out.println();
 
 		// Uno de enteros ahora
 		ArrayList<Integer> masNumeros = new ArrayList<>(List.of(5, 7, 14, 56, 8));
@@ -173,6 +173,16 @@ public class Listas {
 		}
 		for (int n: masNumeros2)
 			System.out.print(n + " - ");
+		
+		System.out.println();
+		
+		// Podemos convertir una lista en un String mediante el método toString
+		String texto = masNumeros.toString();
+		System.out.println(texto);
+		
+		// Esto nos permite dar una salida mas "bonita" eliminando los corchetes con un substring, por ejemplo:
+		texto = texto.substring(1,texto.length()-1);
+		System.out.println(texto);
 
 	}
 }

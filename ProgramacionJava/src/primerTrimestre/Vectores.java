@@ -119,11 +119,23 @@ public class Vectores {
 			System.out.println("Está en la lista de profes");
 		
 		// fill sirve para rellenar todas las posiciones de un array con el mismo valor
+		// sólo funciona en arrays de una dimensión
 		int diasDelMes[] = new int[12];
 		Arrays.fill(diasDelMes,31);
 		for(int mes:diasDelMes)
 			System.out.print(mes + ", ");
 		System.out.println("\n");
+		
+		// si queremos usarlo en un array de dos dimensiones podemos usarlo fila a fila. Así:
+		char[][] tablero = new char[5][10];
+		for(int i=0; i<5; i++)
+			Arrays.fill(tablero[i], 'X');
+		// comprobémoslo:
+		for(int i=0; i<5; i++) {
+			for(int j=0; j<10; j++)
+				System.out.print(tablero[i][i]);
+			System.out.println();
+		}
 		
 		// toString convierte el contenido del array en una cadena de texto
 		String texto = Arrays.toString(muchosMasProfesores);

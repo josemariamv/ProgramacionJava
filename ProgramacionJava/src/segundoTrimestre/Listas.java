@@ -82,7 +82,7 @@ public class Listas {
 		// y un valor negativo si el elemento no está en la lista
 		System.out.println(numeros.indexOf(75));
 
-		// lastInsexOf devuelve la posición de la última ocurrencia
+		// lastIndexOf devuelve la posición de la última ocurrencia
 		System.out.println(numeros.lastIndexOf(75));
 
 		// remove Borra el elemento de la posición '1' en este caso del ArrayList
